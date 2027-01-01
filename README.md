@@ -77,8 +77,6 @@
 [![VIP](https://img.shields.io/badge/%F0%9F%91%91-VIP%20Premium-FFD700?style=for-the-badge&logoColor=black)](https://github.com/cyber-ghost-x)
 [![Ghost Never Die](https://img.shields.io/badge/Ghost-Never%20Die-000000?style=for-the-badge&logo=ghost&logoColor=FFD700)](https://github.com/cyber-ghost-x)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=VIP+Premium;Ghost+Never+Die;Silent+Hunter" alt="VIP premium typing"/>
-
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:7f1d1d,50:1a0000,100:000000&height=180&section=footer&text=Ghost%20Never%20Die&fontSize=36&fontColor=FFD700&animation=blink&fontAlignY=65&stroke=FFD700&strokeWidth=2" alt="Ghost Never Die footer"/>
 
 </div>
