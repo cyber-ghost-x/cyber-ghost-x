@@ -86,7 +86,6 @@ access denied to the weak
 
 ### 👑 VIP Premium
 
-[![VIP](https://img.shields.io/badge/%F0%9F%91%91-VIP%20Premium-FFD700?style=for-the-badge&logoColor=black)](https://github.com/cyber-ghost-x)
 [![Ghost Never Die](https://img.shields.io/badge/Ghost-Never%20Die-000000?style=for-the-badge&logo=ghost&logoColor=FFD700)](https://github.com/cyber-ghost-x)
 
 </div>
