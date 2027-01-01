@@ -96,3 +96,24 @@ $ ./enter_the_matrix.sh
 [OK] trace erased
 > wake up... the code is calling_
 ```
+
+## 🛡️ Cyber Defense Roadmap
+
+<div align="center">
+
+<img src="assets/defense-3d.svg" alt="3D rotating cube shield network" width="100%"/>
+
+</div>
+
+| ⚠️ Threat | 🛡️ Defense |
+|---|---|
+| 🌊 DDoS | Rate limiting, CDN, traffic filtering |
+| 🎣 Phishing | Verify sender, MFA, security awareness |
+| 🦠 Malware | Antivirus, updates, trusted downloads |
+| 🔐 Password Attack | Strong passwords, MFA, password manager |
+| 💉 SQL Injection | Prepared statements, input validation |
+| 🕸️ XSS | Output encoding, CSP headers |
+| 📡 Man-in-the-Middle | HTTPS, VPN, certificate checks |
+| 💾 Ransomware | Offline backups, patching, least privilege |
+
+> 🛡️ Learn defense. Protect systems. Stay ethical.
