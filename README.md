@@ -15,9 +15,9 @@
 
 ## 👻 About Me
 
-- ☠️ **Alias:** Mr Cyber Ghost
-- ⚡ **Codename:** Silent Hunter
-- 🔥 **Creed:** Ghost Never Die
+- ☠️ **Alias:** Shadow Operator
+- ⚡ **Codename:** Night Phantom
+- 🔥 **Creed:** Fear the unseen
 - 🔒 **Rule:** Access denied to the weak
 - ⚠️ **Warning:** Enter at your own risk
 - 🌑 **Style:** Silent • Unseen • Unstoppable
@@ -75,7 +75,6 @@
 ### 👑 VIP Premium
 
 [![VIP](https://img.shields.io/badge/%F0%9F%91%91-VIP%20Premium-FFD700?style=for-the-badge&logoColor=black)](https://github.com/cyber-ghost-x)
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7f1d1d,50:1a0000,100:000000&height=180&section=footer&text=Ghost%20Never%20Die&fontSize=36&fontColor=FFD700&animation=blink&fontAlignY=65&stroke=FFD700&strokeWidth=2" alt="Ghost Never Die footer"/>
+[![Ghost Never Die](https://img.shields.io/badge/Ghost-Never%20Die-000000?style=for-the-badge&logo=ghost&logoColor=FFD700)](https://github.com/cyber-ghost-x)
 
 </div>
