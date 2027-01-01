@@ -39,17 +39,18 @@
 <table width="100%">
 <thead>
 <tr>
-<th width="40%" align="left">👻 Project</th>
-<th width="30%" align="center">⚡ Type</th>
-<th width="30%" align="center">🔥 Status</th>
+<th width="34%" align="left">👻 Project</th>
+<th width="22%" align="center">⚡ Type</th>
+<th width="22%" align="center">🔥 Status</th>
+<th width="22%" align="center">🔗 Link</th>
 </tr>
 </thead>
 <tbody>
-<tr><td><b>Red</b></td><td align="center">App</td><td align="center">🔜 Soon</td></tr>
-<tr><td><b>Ransomware</b></td><td align="center">App</td><td align="center">🔜 Soon</td></tr>
-<tr><td><b>IPTracker</b></td><td align="center">Tool</td><td align="center">🔜 Soon</td></tr>
-<tr><td><b>PhoneLocker</b></td><td align="center">App</td><td align="center">🔜 Soon</td></tr>
-<tr><td><b>BootLocker</b></td><td align="center">App</td><td align="center">🔜 Soon</td></tr>
+<tr><td><b>RED</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
+<tr><td><b>Ransomware</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
+<tr><td><b>IP Tracker</b></td><td align="center">Tool</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
+<tr><td><b>Phone Locker</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
+<tr><td><b>Boot Locker</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
 </tbody>
 </table>
 
