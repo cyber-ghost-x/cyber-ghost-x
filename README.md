@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hacker-logo-wide.svg" alt="Cyber Ghost hacker logo" width="100%"/>
+<img src="assets/hacker-mask-wide.svg" alt="Cyber Ghost hacker mask logo" width="100%"/>
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,40:1a0000,70:7f1d1d,100:FFD700&height=300&section=header&text=Cyber%20Ghost&fontSize=64&fontColor=FFD700&animation=blink&fontAlignY=40&desc=Premium%20Ghostnet%20%E2%80%A2%20Ghost%20Never%20Die&descAlignY=60&descSize=24&descColor=ffffff&stroke=FFD700&strokeWidth=2" alt="Cyber Ghost Premium Ghostnet"/>
 
