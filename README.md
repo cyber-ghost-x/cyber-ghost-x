@@ -46,11 +46,11 @@
 </tr>
 </thead>
 <tbody>
-<tr><td><b>RAT</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
-<tr><td><b>Ransomware</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
-<tr><td><b>IP Tracker</b></td><td align="center">Tool</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
-<tr><td><b>Phone Locker</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
-<tr><td><b>Boot Locker</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
+<tr><td><b>RAT</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center"><a href="https://github.com/cyber-ghost-x/cyber-ghost-x"><img src="https://img.shields.io/badge/Link-blue?style=for-the-badge" alt="Link"/></a></td></tr>
+<tr><td><b>Ransomware</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center"><a href="https://github.com/cyber-ghost-x/cyber-ghost-x"><img src="https://img.shields.io/badge/Link-blue?style=for-the-badge" alt="Link"/></a></td></tr>
+<tr><td><b>IP Tracker</b></td><td align="center">Tool</td><td align="center">🔜 Soon</td><td align="center"><a href="https://github.com/cyber-ghost-x/cyber-ghost-x"><img src="https://img.shields.io/badge/Link-blue?style=for-the-badge" alt="Link"/></a></td></tr>
+<tr><td><b>Phone Locker</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center"><a href="https://github.com/cyber-ghost-x/cyber-ghost-x"><img src="https://img.shields.io/badge/Link-blue?style=for-the-badge" alt="Link"/></a></td></tr>
+<tr><td><b>Boot Locker</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center"><a href="https://github.com/cyber-ghost-x/cyber-ghost-x"><img src="https://img.shields.io/badge/Link-blue?style=for-the-badge" alt="Link"/></a></td></tr>
 </tbody>
 </table>
 
