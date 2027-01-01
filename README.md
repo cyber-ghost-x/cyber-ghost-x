@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:1a0000,100:7f1d1d&height=260&section=header&text=Mr%20Cyber%20Ghost&fontSize=56&fontColor=FFD700&animation=twinkling&fontAlignY=42&desc=Premium%20%E2%80%A2%20Ghost%20Never%20Die&descAlignY=62&descSize=22&descColor=ffffff" alt="Mr Cyber Ghost banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=Access+denied+to+the+weak;Enter+at+your+own+risk;Apps+-+Posts+-+Files;Ghost+Never+Die" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=Access+denied+to+the+weak;Enter+at+your+own+risk;Apps+%E2%80%A2+Files;Ghost+Never+Die" alt="Typing animation"/>
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 ## 👻 About Me
 
-**Mr Cyber Ghost ☠️** — Cyber Ghost X. Silent wings, red eyes. I build premium tools, clean hacker-style projects, and private vault experiences. **Apps • Posts • Files** — clean, fast, secure.
+**Mr Cyber Ghost ☠️** — Cyber Ghost X. Silent wings, red eyes. I build premium tools, clean hacker-style projects, and private vault experiences. **Apps • Files** — clean, fast, secure.
 
 ⚠️ *Access denied to the weak. Enter at your own risk.*
 
@@ -32,7 +32,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [cyber-ghost-x](https://github.com/cyber-ghost-x/cyber-ghost-x) | 👻 Profile README — Mr Cyber Ghost | Markdown |
-| **CGX Team** | 🦅 Apps • Posts • Files | Cyber Ghost X |
+| **CGX Team** | 🦅 Apps • Files | Cyber Ghost X |
 | **Ghost Never Die** | ☠️ Premium hacker-style branding | Design |
 
 ## 📊 GitHub Stats
