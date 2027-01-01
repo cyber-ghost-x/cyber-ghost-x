@@ -86,13 +86,13 @@ access denied to the weak
 
 </div>
 
-```python
-class Phantom:
-    mode = "invisible"
-    signal = "encrypted"
-
-    def enter(self):
-        return "no trace left behind"
-
-print(Phantom().enter())
+```bash
+# 01010100 01101000 01100101 00100000 01101101 01100001 01110100 01110010 01101001 01111000
+$ git clone https://github.com/cyber-ghost-x/cyber-ghost-x.git
+$ cd cyber-ghost-x
+$ ./enter_the_matrix.sh
+[OK] signal encrypted
+[OK] identity hidden
+[OK] trace erased
+> wake up... the code is calling_
 ```
