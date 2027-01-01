@@ -8,7 +8,6 @@
 
 <br/>
 
-[![Premium](https://img.shields.io/badge/%E2%AD%90-Premium-FFD700?style=for-the-badge&logoColor=black)](https://github.com/cyber-ghost-x)
 [![GitHub](https://img.shields.io/badge/GitHub-cyber--ghost--x-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cyber-ghost-x)
 [![CGX Team](https://img.shields.io/badge/CGX-Team-7f1d1d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cyber-ghost-x)
 [![Ghost Never Die](https://img.shields.io/badge/Ghost-Never%20Die-000000?style=for-the-badge&logo=ghost&logoColor=white)](https://github.com/cyber-ghost-x)
@@ -75,14 +74,6 @@ access denied to the weak
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=cyber-ghost-x&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=cyber-ghost-x&theme=react-dark&hide_border=true&bg_color=0d1117&color=FFD700&line=7f1d1d&point=ffffff&custom_title=%20" alt="Activity graph"/>
-
-</div>
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=cyber-ghost-x&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub trophies" width="100%"/>
 
 </div>
 
