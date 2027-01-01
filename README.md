@@ -51,9 +51,9 @@
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=cyber-ghost-x&label=Profile%20views&color=7f1d1d&style=flat)
-[![Followers](https://img.shields.io/github/followers/cyber-ghost-x?label=Followers&style=flat&color=000000)](https://github.com/cyber-ghost-x?tab=followers)
-[![Stars](https://img.shields.io/github/stars/cyber-ghost-x?label=Stars&style=flat&color=7f1d1d)](https://github.com/cyber-ghost-x?tab=repositories)
+![Profile views](https://komarev.com/ghpvc/?username=cyber-ghost-x&label=Profile%20views&color=FFD700&labelColor=000000&style=for-the-badge)
+[![Followers](https://img.shields.io/github/followers/cyber-ghost-x?label=Followers&style=for-the-badge&color=000000)](https://github.com/cyber-ghost-x?tab=followers)
+[![Stars](https://img.shields.io/github/stars/cyber-ghost-x?label=Stars&style=for-the-badge&color=7f1d1d)](https://github.com/cyber-ghost-x?tab=repositories)
 
 ### 👻 Ghost Never Die
 
