@@ -21,6 +21,10 @@
 - 🔒 **Rule:** Access denied to the weak
 - ⚠️ **Warning:** Enter at your own risk
 - 🌑 **Style:** Silent • Unseen • Unstoppable
+- 💀 I don't knock on doors — I walk through walls.
+- 🌑 Darkness is not my enemy, it's my home.
+- ⚡ One click, and the silence begins.
+- 🔥 You won't see me coming. You won't see me leave.
 
 ## 🛠️ Tech Stack
 
