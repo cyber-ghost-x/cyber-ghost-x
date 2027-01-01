@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2b0"/><stop offset="0.45" stop-color="#FFD700"/><stop offset="1" stop-color="#b8860b"/></linearGradient>
+<radialGradient id="core" cx="0.5" cy="0.4" r="0.8"><stop offset="0" stop-color="#2a0000"/><stop offset="1" stop-color="#000000"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="360" fill="#000000"/>
+<g font-family="monospace" font-size="15" fill="#00FF9C" opacity="0.55">
+<text x="24" y="40">1010<animate attributeName="y" values="20;340" dur="3.2s" repeatCount="indefinite"/></text>
+<text x="842" y="40">0101<animate attributeName="y" values="340;20" dur="3.8s" repeatCount="indefinite"/></text>
+<text x="420" y="40">1100<animate attributeName="y" values="60;320" dur="4.2s" repeatCount="indefinite"/></text>
+<text x="760" y="40">0011<animate attributeName="y" values="320;60" dur="3.1s" repeatCount="indefinite"/></text>
+<text x="560" y="40">0110<animate attributeName="y" values="30;330" dur="3.6s" repeatCount="indefinite"/></text>
+</g>
+<circle cx="200" cy="180" r="140" fill="none" stroke="url(#gold)" stroke-width="7" stroke-dasharray="46 16" filter="url(#glow)"><animateTransform attributeName="transform" type="rotate" from="0 200 180" to="360 200 180" dur="10s" repeatCount="indefinite"/></circle>
+<circle cx="200" cy="180" r="124" fill="url(#core)" stroke="#7f1d1d" stroke-width="5"/>
+<circle cx="200" cy="180" r="112" fill="none" stroke="#ff1a1a" stroke-width="2" stroke-dasharray="8 10" opacity="0.8"><animateTransform attributeName="transform" type="rotate" from="360 200 180" to="0 200 180" dur="14s" repeatCount="indefinite"/></circle>
+<path d="M200 48 Q286 78 292 168 Q296 252 252 312 L148 312 Q104 252 108 168 Q114 78 200 48 Z" fill="#0a0a0a" stroke="url(#gold)" stroke-width="5" filter="url(#glow)"/>
+<path d="M200 78 Q258 100 262 172 Q264 232 232 278 L168 278 Q136 232 138 172 Q142 100 200 78 Z" fill="#050505" stroke="#7f1d1d" stroke-width="3"/>
+<ellipse cx="200" cy="182" rx="52" ry="66" fill="#000000"/>
+<circle cx="176" cy="168" r="10" fill="#ff1a1a" filter="url(#glow)"><animate attributeName="r" values="8;13;8" dur="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.4;1" dur="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="224" cy="168" r="10" fill="#ff1a1a" filter="url(#glow)"><animate attributeName="r" values="13;8;13" dur="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.4;1;0.4" dur="0.9s" repeatCount="indefinite"/></circle>
+<path d="M152 205 Q200 228 248 205 L242 252 Q200 272 158 252 Z" fill="#111111" stroke="url(#gold)" stroke-width="3"/>
+<g stroke="#FFD700" stroke-width="2" fill="none" opacity="0.9">
+<path d="M158 238 H188 V252"/><path d="M242 238 H212 V252"/><path d="M200 228 V258"/>
+<circle cx="158" cy="238" r="3" fill="#FFD700"/><circle cx="242" cy="238" r="3" fill="#FFD700"/><circle cx="200" cy="258" r="3" fill="#FFD700"/>
+</g>
+<polygon points="312,120 288,168 306,168 292,205 330,152 310,152 326,120" fill="url(#gold)" filter="url(#glow)"><animate attributeName="opacity" values="1;0.1;1" dur="0.55s" repeatCount="indefinite"/></polygon>
+<text x="615" y="140" font-family="monospace" font-size="64" font-weight="bold" fill="url(#gold)" text-anchor="middle" filter="url(#glow)">CYBER GHOST</text>
+<text x="615" y="196" font-family="monospace" font-size="28" letter-spacing="6" fill="#00FF9C" text-anchor="middle">S I L E N T   H U N T E R<animate attributeName="opacity" values="1;0.35;1" dur="1.2s" repeatCount="indefinite"/></text>
+<text x="615" y="242" font-family="monospace" font-size="26" letter-spacing="10" fill="#ffffff" text-anchor="middle">ACCESS DENIED</text>
+<text x="615" y="292" font-family="monospace" font-size="20" fill="#00FF9C" text-anchor="middle">&gt; access granted_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></text>
+<rect x="405" y="312" width="420" height="5" fill="url(#gold)"><animate attributeName="opacity" values="1;0.2;1;0.4;1" dur="0.8s" repeatCount="indefinite"/></rect>
+</svg>
