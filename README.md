@@ -58,8 +58,6 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cyber-ghost-x&theme=tokyonight" alt="GitHub stats"/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=cyber-ghost-x&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=cyber-ghost-x&theme=react-dark&hide_border=true&bg_color=0d1117&color=FFD700&line=7f1d1d&point=ffffff" alt="Activity graph"/>
