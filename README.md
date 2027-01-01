@@ -2,9 +2,7 @@
 
 <img src="assets/images.jpeg" alt="Cyber Ghost hacker mask logo" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,40:1a0000,70:7f1d1d,100:FFD700&height=300&section=header&text=Cyber%20Ghost&fontSize=64&fontColor=FFD700&animation=blink&fontAlignY=40&desc=Premium%20Ghostnet%20%E2%80%A2%20Ghost%20Never%20Die&descAlignY=60&descSize=24&descColor=ffffff&stroke=FFD700&strokeWidth=2" alt="Cyber Ghost Premium Ghostnet"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Access+denied+to+the+weak;%E2%9A%A1+Enter+at+your+own+risk;%E2%9A%A1+Apps+and+Files;%E2%9A%A1+Ghost+Never+Die" alt="Typing animation"/>
+<img src="assets/hacker-terminal.svg" alt="Hacker terminal animation" width="100%"/>
 
 <br/>
 
