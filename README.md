@@ -101,7 +101,7 @@ $ ./enter_the_matrix.sh
 
 <div align="center">
 
-<img src="assets/defense-3d.svg?v=4" alt="3D rotating cube shield network" width="100%"/>
+<img src="assets/defense-3d.svg?v=5" alt="3D rotating cube shield network" width="100%"/>
 
 </div>
 
