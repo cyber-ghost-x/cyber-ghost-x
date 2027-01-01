@@ -39,27 +39,17 @@
 <table width="100%">
 <thead>
 <tr>
-<th width="30%" align="left">⭐ Project</th>
-<th width="45%" align="left">👻 What it does</th>
-<th width="25%" align="center">⚡ Stack / Status</th>
+<th width="40%" align="left">👻 Project</th>
+<th width="30%" align="center">⚡ Type</th>
+<th width="30%" align="center">🔥 Status</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>👻 <a href="https://github.com/cyber-ghost-x/cyber-ghost-x"><b>cyber-ghost-x</b></a></td>
-<td>Profile README — Mr Cyber Ghost</td>
-<td align="center"><img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=FFD700" alt="Markdown"/> <img src="https://img.shields.io/badge/Active-FFD700?style=for-the-badge&logoColor=black" alt="Active"/></td>
-</tr>
-<tr>
-<td>🦅 <b>CGX Team</b></td>
-<td>Cyber Ghost X</td>
-<td align="center"><img src="https://img.shields.io/badge/Coming%20Soon-7f1d1d?style=for-the-badge&logoColor=white" alt="Coming Soon"/></td>
-</tr>
-<tr>
-<td>☠️ <b>Ghost Never Die</b></td>
-<td>Premium hacker-style branding</td>
-<td align="center"><img src="https://img.shields.io/badge/Coming%20Soon-000000?style=for-the-badge&logoColor=FFD700" alt="Coming Soon"/></td>
-</tr>
+<tr><td><b>MyNote</b></td><td align="center">App</td><td align="center">✅ Active</td></tr>
+<tr><td><b>FiberPro</b></td><td align="center">App</td><td align="center">✅ Active</td></tr>
+<tr><td><b>CyberGhostX</b></td><td align="center">Bot</td><td align="center">✅ Active</td></tr>
+<tr><td><b>MRGHOST</b></td><td align="center">Website</td><td align="center">✅ Active</td></tr>
+<tr><td><b>IPTracker</b></td><td align="center">Tool</td><td align="center">🔜 Soon</td></tr>
 </tbody>
 </table>
 
