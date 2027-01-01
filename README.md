@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,40:1a0000,70:7f1d1d,100:FFD700&height=300&section=header&text=Cyber%20Ghost&fontSize=64&fontColor=FFD700&animation=twinkling&fontAlignY=40&desc=Premium%20Ghostnet%20%E2%80%A2%20Ghost%20Never%20Die&descAlignY=60&descSize=24&descColor=ffffff&stroke=FFD700&strokeWidth=2" alt="Cyber Ghost Premium Ghostnet"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,40:1a0000,70:7f1d1d,100:FFD700&height=300&section=header&text=Cyber%20Ghost&fontSize=64&fontColor=FFD700&animation=blink&fontAlignY=40&desc=Premium%20Ghostnet%20%E2%80%A2%20Ghost%20Never%20Die&descAlignY=60&descSize=24&descColor=ffffff&stroke=FFD700&strokeWidth=2" alt="Cyber Ghost Premium Ghostnet"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Access+denied+to+the+weak;%E2%9A%A1+Enter+at+your+own+risk;%E2%9A%A1+Apps+and+Files;%E2%9A%A1+Ghost+Never+Die" alt="Typing animation"/>
 
@@ -13,7 +13,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FFD700,100:7f1d1d&height=6&animation=twinkling" alt="lightning divider" width="100%"/>
+<img src="assets/lightning.svg" alt="Lightning animation" width="100%"/>
 
 ## 👻 About Me
 
@@ -21,7 +21,7 @@
 
 ⚠️ *Access denied to the weak. Enter at your own risk.*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FFD700,100:7f1d1d&height=6&animation=twinkling" alt="lightning divider" width="100%"/>
+<img src="assets/lightning.svg" alt="Lightning animation" width="100%"/>
 
 ## 🛠️ Tech Stack
 
@@ -31,7 +31,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FFD700,100:7f1d1d&height=6&animation=twinkling" alt="lightning divider" width="100%"/>
+<img src="assets/lightning.svg" alt="Lightning animation" width="100%"/>
 
 ## 🚀 Featured Projects
 
@@ -41,7 +41,7 @@
 | **CGX Team** | 🦅 Apps • Files | Cyber Ghost X |
 | **Ghost Never Die** | ☠️ Premium hacker-style branding | Design |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FFD700,100:7f1d1d&height=6&animation=twinkling" alt="lightning divider" width="100%"/>
+<img src="assets/lightning.svg" alt="Lightning animation" width="100%"/>
 
 ## 📊 GitHub Stats
 
@@ -55,7 +55,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FFD700,100:7f1d1d&height=6&animation=twinkling" alt="lightning divider" width="100%"/>
+<img src="assets/lightning.svg" alt="Lightning animation" width="100%"/>
 
 ### 👀 Visitors
 
@@ -69,6 +69,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2000&pause=800&color=00FF9C&center=true&vCenter=true&width=600&lines=Premium+Apps+and+Files;Ghost+Never+Die" alt="Premium typing"/>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7f1d1d,50:1a0000,100:000000&height=180&section=footer&text=Ghost%20Never%20Die&fontSize=36&fontColor=FFD700&animation=twinkling&fontAlignY=65&stroke=FFD700&strokeWidth=2" alt="Ghost Never Die footer"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7f1d1d,50:1a0000,100:000000&height=180&section=footer&text=Ghost%20Never%20Die&fontSize=36&fontColor=FFD700&animation=blink&fontAlignY=65&stroke=FFD700&strokeWidth=2" alt="Ghost Never Die footer"/>
 
 </div>
