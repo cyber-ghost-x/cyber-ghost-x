@@ -36,11 +36,32 @@
 
 ## 🚀 Featured Projects
 
-| ⭐ Premium Projects |
-|---|
-| 👻 **[cyber-ghost-x](https://github.com/cyber-ghost-x/cyber-ghost-x)** — Profile README — Mr Cyber Ghost &nbsp; ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=FFD700) ![Active](https://img.shields.io/badge/Active-FFD700?style=for-the-badge&logoColor=black) |
-| 🦅 **CGX Team** — Cyber Ghost X &nbsp; ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-7f1d1d?style=for-the-badge&logoColor=white) |
-| ☠️ **Ghost Never Die** — Premium hacker-style branding &nbsp; ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-000000?style=for-the-badge&logoColor=FFD700) |
+<table width="100%">
+<thead>
+<tr>
+<th width="30%" align="left">⭐ Project</th>
+<th width="45%" align="left">👻 What it does</th>
+<th width="25%" align="center">⚡ Stack / Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>👻 <a href="https://github.com/cyber-ghost-x/cyber-ghost-x"><b>cyber-ghost-x</b></a></td>
+<td>Profile README — Mr Cyber Ghost</td>
+<td align="center"><img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=FFD700" alt="Markdown"/> <img src="https://img.shields.io/badge/Active-FFD700?style=for-the-badge&logoColor=black" alt="Active"/></td>
+</tr>
+<tr>
+<td>🦅 <b>CGX Team</b></td>
+<td>Cyber Ghost X</td>
+<td align="center"><img src="https://img.shields.io/badge/Coming%20Soon-7f1d1d?style=for-the-badge&logoColor=white" alt="Coming Soon"/></td>
+</tr>
+<tr>
+<td>☠️ <b>Ghost Never Die</b></td>
+<td>Premium hacker-style branding</td>
+<td align="center"><img src="https://img.shields.io/badge/Coming%20Soon-000000?style=for-the-badge&logoColor=FFD700" alt="Coming Soon"/></td>
+</tr>
+</tbody>
+</table>
 
 ## 📊 GitHub Stats
 
