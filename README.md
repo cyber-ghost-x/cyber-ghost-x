@@ -45,11 +45,11 @@
 </tr>
 </thead>
 <tbody>
-<tr><td><b>MyNote</b></td><td align="center">App</td><td align="center">✅ Active</td></tr>
-<tr><td><b>FiberPro</b></td><td align="center">App</td><td align="center">✅ Active</td></tr>
-<tr><td><b>CyberGhostX</b></td><td align="center">Bot</td><td align="center">✅ Active</td></tr>
-<tr><td><b>MRGHOST</b></td><td align="center">Website</td><td align="center">✅ Active</td></tr>
+<tr><td><b>Red</b></td><td align="center">App</td><td align="center">🔜 Soon</td></tr>
+<tr><td><b>Ransomware</b></td><td align="center">App</td><td align="center">🔜 Soon</td></tr>
 <tr><td><b>IPTracker</b></td><td align="center">Tool</td><td align="center">🔜 Soon</td></tr>
+<tr><td><b>PhoneLocker</b></td><td align="center">App</td><td align="center">🔜 Soon</td></tr>
+<tr><td><b>BootLocker</b></td><td align="center">App</td><td align="center">🔜 Soon</td></tr>
 </tbody>
 </table>
 
