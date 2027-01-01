@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90">
+<rect width="900" height="90" fill="#000000"/>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7f1d1d"/><stop offset="0.5" stop-color="#FFD700"/><stop offset="1" stop-color="#7f1d1d"/></linearGradient></defs>
+<rect x="0" y="42" width="900" height="6" fill="url(#g)"><animate attributeName="opacity" values="1;0.2;1;0.4;1" dur="0.8s" repeatCount="indefinite"/></rect>
+<g fill="#FFD700" stroke="#ffffff" stroke-width="2">
+<polygon points="450,5 415,50 445,50 430,85 485,35 452,35 475,5"><animate attributeName="opacity" values="1;0.1;1;0.3;1" dur="0.6s" repeatCount="indefinite"/></polygon>
+<polygon points="150,15 130,45 148,45 138,70 172,38 152,38 165,15"><animate attributeName="opacity" values="0.2;1;0.2;1" dur="0.9s" repeatCount="indefinite"/></polygon>
+<polygon points="750,15 730,45 748,45 738,70 772,38 752,38 765,15"><animate attributeName="opacity" values="1;0.2;1;0.2" dur="0.7s" repeatCount="indefinite"/></polygon>
+</g>
+<text x="450" y="38" font-family="monospace" font-size="20" font-weight="bold" fill="#00FF9C" text-anchor="middle">PREMIUM GHOSTNET</text>
+</svg>
