@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/ghost-logo.svg" alt="Cyber Ghost animated logo" width="200"/>
+
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,40:1a0000,70:7f1d1d,100:FFD700&height=300&section=header&text=Cyber%20Ghost&fontSize=64&fontColor=FFD700&animation=blink&fontAlignY=40&desc=Premium%20Ghostnet%20%E2%80%A2%20Ghost%20Never%20Die&descAlignY=60&descSize=24&descColor=ffffff&stroke=FFD700&strokeWidth=2" alt="Cyber Ghost Premium Ghostnet"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%E2%9A%A1+Access+denied+to+the+weak;%E2%9A%A1+Enter+at+your+own+risk;%E2%9A%A1+Apps+and+Files;%E2%9A%A1+Ghost+Never+Die" alt="Typing animation"/>
@@ -13,15 +15,11 @@
 
 </div>
 
-<img src="assets/lightning.svg" alt="Lightning animation" width="100%"/>
-
 ## 👻 About Me
 
 **Mr Cyber Ghost ☠️** — Cyber Ghost X. Silent wings, red eyes. I build premium tools, clean hacker-style projects, and private vault experiences. **Apps • Files** — clean, fast, secure.
 
 ⚠️ *Access denied to the weak. Enter at your own risk.*
-
-<img src="assets/lightning.svg" alt="Lightning animation" width="100%"/>
 
 ## 🛠️ Tech Stack
 
@@ -31,8 +29,6 @@
 
 </div>
 
-<img src="assets/lightning.svg" alt="Lightning animation" width="100%"/>
-
 ## 🚀 Featured Projects
 
 | Project | What it does | Stack |
@@ -40,8 +36,6 @@
 | [cyber-ghost-x](https://github.com/cyber-ghost-x/cyber-ghost-x) | 👻 Profile README — Mr Cyber Ghost | Markdown |
 | **CGX Team** | 🦅 Apps • Files | Cyber Ghost X |
 | **Ghost Never Die** | ☠️ Premium hacker-style branding | Design |
-
-<img src="assets/lightning.svg" alt="Lightning animation" width="100%"/>
 
 ## 📊 GitHub Stats
 
@@ -54,8 +48,6 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=cyber-ghost-x&theme=react-dark&hide_border=true&bg_color=0d1117&color=FFD700&line=7f1d1d&point=ffffff" alt="Activity graph"/>
 
 </div>
-
-<img src="assets/lightning.svg" alt="Lightning animation" width="100%"/>
 
 ### 👀 Visitors
 
