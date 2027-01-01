@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d1117,100:7f1d1d&height=220&section=header&text=Mr%20Cyber%20Ghost&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ghost%20Never%20Die&descAlignY=58&descSize=20" alt="Mr Cyber Ghost banner"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:1a0000,100:7f1d1d&height=260&section=header&text=Mr%20Cyber%20Ghost&fontSize=56&fontColor=FFD700&animation=twinkling&fontAlignY=42&desc=Premium%20%E2%80%A2%20Ghost%20Never%20Die&descAlignY=62&descSize=22&descColor=ffffff" alt="Mr Cyber Ghost banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Access+denied+to+the+weak;Enter+at+your+own+risk;Apps+%E2%80%A2+Posts+%E2%80%A2+Files;Ghost+Never+Die" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=Access+denied+to+the+weak;Enter+at+your+own+risk;Apps+-+Posts+-+Files;Ghost+Never+Die" alt="Typing animation"/>
 
 <br/>
 
+[![Premium](https://img.shields.io/badge/%E2%AD%90-Premium-FFD700?style=for-the-badge&logoColor=black)](https://github.com/cyber-ghost-x)
 [![GitHub](https://img.shields.io/badge/GitHub-cyber--ghost--x-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cyber-ghost-x)
 [![CGX Team](https://img.shields.io/badge/CGX-Team-7f1d1d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cyber-ghost-x)
 [![Ghost Never Die](https://img.shields.io/badge/Ghost-Never%20Die-000000?style=for-the-badge&logo=ghost&logoColor=white)](https://github.com/cyber-ghost-x)
@@ -41,6 +42,8 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cyber-ghost-x&theme=tokyonight" alt="GitHub stats"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=cyber-ghost-x&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=cyber-ghost-x&theme=react-dark&hide_border=true&bg_color=0d1117&color=FFD700&line=7f1d1d&point=ffffff" alt="Activity graph"/>
 
 </div>
 
