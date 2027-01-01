@@ -38,7 +38,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=cyber-ghost-x&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cyber-ghost-x&theme=tokyonight" alt="GitHub stats"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=cyber-ghost-x&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
 
