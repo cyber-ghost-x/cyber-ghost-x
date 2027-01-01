@@ -57,6 +57,8 @@
 
 ### 👻 Ghost Never Die
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f1d1d,50:0d1117,100:000000&height=120&section=footer" alt="Footer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2000&pause=800&color=FFD700&center=true&vCenter=true&width=600&lines=Premium+Apps+and+Files;Ghost+Never+Die" alt="Premium typing"/>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7f1d1d,50:1a0000,100:000000&height=180&section=footer&text=Ghost%20Never%20Die&fontSize=36&fontColor=FFD700&animation=twinkling&fontAlignY=65" alt="Ghost Never Die footer"/>
 
 </div>
