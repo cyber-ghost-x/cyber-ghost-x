@@ -6,6 +6,4 @@
 
 ### Apps • Posts • Files
 
-[https://mrghostnet.wordpress.com](https://mrghostnet.wordpress.com)
-
 </div>
