@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:1a0000,100:7f1d1d&height=260&section=header&text=Mr%20Cyber%20Ghost&fontSize=56&fontColor=FFD700&animation=twinkling&fontAlignY=42&desc=Premium%20%E2%80%A2%20Ghost%20Never%20Die&descAlignY=62&descSize=22&descColor=ffffff" alt="Mr Cyber Ghost banner"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,40:1a0000,70:7f1d1d,100:FFD700&height=300&section=header&text=Cyber%20Ghost&fontSize=64&fontColor=FFD700&animation=twinkling&fontAlignY=40&desc=Premium%20Ghostnet%20%E2%80%A2%20Ghost%20Never%20Die&descAlignY=60&descSize=24&descColor=ffffff" alt="Cyber Ghost Premium Ghostnet"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=Access+denied+to+the+weak;Enter+at+your+own+risk;Apps+%E2%80%A2+Files;Ghost+Never+Die" alt="Typing animation"/>
 
