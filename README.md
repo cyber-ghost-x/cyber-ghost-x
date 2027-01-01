@@ -46,7 +46,7 @@
 </tr>
 </thead>
 <tbody>
-<tr><td><b>RED</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
+<tr><td><b>RAT</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
 <tr><td><b>Ransomware</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
 <tr><td><b>IP Tracker</b></td><td align="center">Tool</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
 <tr><td><b>Phone Locker</b></td><td align="center">App</td><td align="center">🔜 Soon</td><td align="center">Link</td></tr>
