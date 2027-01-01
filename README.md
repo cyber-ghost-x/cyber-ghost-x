@@ -15,9 +15,12 @@
 
 ## 👻 About Me
 
-**Mr Cyber Ghost ☠️** — Cyber Ghost X. Silent wings, red eyes. I build premium tools, clean hacker-style projects, and private vault experiences. **Apps • Files** — clean, fast, secure.
-
-⚠️ *Access denied to the weak. Enter at your own risk.*
+- ☠️ **Name:** Mr Cyber Ghost
+- ⚡ **Identity:** Silent Hunter
+- 🔥 **Motto:** Ghost Never Die
+- 🔒 **Rule:** Access denied to the weak
+- ⚠️ **Warning:** Enter at your own risk
+- 🌑 **Style:** Silent • Unseen • Unstoppable
 
 ## 🛠️ Tech Stack
 
