@@ -36,11 +36,11 @@
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [cyber-ghost-x](https://github.com/cyber-ghost-x/cyber-ghost-x) | 👻 Profile README — Mr Cyber Ghost | Markdown |
-| **CGX Team** | 🦅 Apps • Files | Cyber Ghost X |
-| **Ghost Never Die** | ☠️ Premium hacker-style branding | Design |
+| ⭐ Premium Projects |
+|---|
+| 👻 **[cyber-ghost-x](https://github.com/cyber-ghost-x/cyber-ghost-x)** — Profile README — Mr Cyber Ghost &nbsp; ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=FFD700) ![Active](https://img.shields.io/badge/Active-FFD700?style=for-the-badge&logoColor=black) |
+| 🦅 **CGX Team** — Cyber Ghost X &nbsp; ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-7f1d1d?style=for-the-badge&logoColor=white) |
+| ☠️ **Ghost Never Die** — Premium hacker-style branding &nbsp; ![Coming Soon](https://img.shields.io/badge/Coming%20Soon-000000?style=for-the-badge&logoColor=FFD700) |
 
 ## 📊 GitHub Stats
 
