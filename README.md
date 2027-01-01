@@ -77,7 +77,7 @@ access denied to the weak
 
 </div>
 
-### 👀 Visitors
+<div align="center">  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=Silence+is+my+weapon;Darkness+is+my+home;Ghost+Never+Die" alt="Typing quote"/>  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cyber-ghost-x&theme=tokyonight" alt="Language chart"/>  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote card"/>  </div>  ### 👀 Visitors
 
 <div align="center">
 
